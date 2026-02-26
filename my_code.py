@@ -17,4 +17,4 @@ print(b)
 Average =(a+b)/2
 print("total:",Average)
 
-
+print("hello")
